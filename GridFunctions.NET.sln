@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GridFunctions.NET", "GridFunctions.NET\GridFunctions.NET.csproj", "{F8CBF9C0-0BDE-449F-81E4-7CFD5812A82C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F8CBF9C0-0BDE-449F-81E4-7CFD5812A82C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8CBF9C0-0BDE-449F-81E4-7CFD5812A82C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8CBF9C0-0BDE-449F-81E4-7CFD5812A82C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8CBF9C0-0BDE-449F-81E4-7CFD5812A82C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {45C2E6FD-E3CB-427E-A6AF-9B6DB1639ED4}
+	EndGlobalSection
+EndGlobal
